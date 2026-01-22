@@ -1,0 +1,26 @@
+# ninja log v6
+50	273	7906703590577671	MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+1279	1535	7906703602862884	MyFirstApp.exe	c0f9d845b8a97916
+50	273	7906703590577671	MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+50	273	7906703590577671	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+50	273	7906703590577671	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+362	540	7906422295838901	CMakeFiles/MyFirstApp.dir/MyFirstApp_autogen/mocs_compilation.cpp.obj	f95cabf6a8b495ed
+274	1279	7906703592808808	CMakeFiles/MyFirstApp.dir/main.cpp.obj	f68c16b946f528ab
+37	265	7906705323787848	MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+37	265	7906705323787848	MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+37	265	7906705323787848	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+37	265	7906705323787848	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+266	1237	7906705326076231	CMakeFiles/MyFirstApp.dir/main.cpp.obj	f68c16b946f528ab
+1237	1488	7906705335787229	MyFirstApp.exe	c0f9d845b8a97916
+52	273	7906706634026722	MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+52	273	7906706634026722	MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+52	273	7906706634026722	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+52	273	7906706634026722	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+274	1181	7906706636243418	CMakeFiles/MyFirstApp.dir/main.cpp.obj	f68c16b946f528ab
+1182	1419	7906706645322740	MyFirstApp.exe	c0f9d845b8a97916
+71	381	7907789471782563	MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+71	381	7907789471782563	MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+71	381	7907789471782563	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/timestamp	5cad1be6b2a8a05e
+71	381	7907789471782563	D:/QtApplications/MyFirstApp/build/Desktop_Qt_6_9_2_MinGW_64_bit-Debug/MyFirstApp_autogen/mocs_compilation.cpp	5cad1be6b2a8a05e
+383	2441	7907789474891274	CMakeFiles/MyFirstApp.dir/main.cpp.obj	f68c16b946f528ab
+2441	3068	7907789495484528	MyFirstApp.exe	c0f9d845b8a97916
