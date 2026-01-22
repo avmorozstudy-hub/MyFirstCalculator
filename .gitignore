@@ -1,0 +1,10 @@
+# Qt Creator
+*.user
+
+# Build directories
+build/
+bin/
+
+# Temporary files
+*.o
+*.obj
